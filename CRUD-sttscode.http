@@ -1,0 +1,6 @@
+@CRUD_sttscode_HostAddress = http://localhost:5106
+
+GET {{CRUD_sttscode_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
